@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="colorPrimary">#BB86FC</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="gray">#A0A0A0</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="timer_color">#FF0266</color>
+    <color name="option_text">#FFFFFF</color>
+    <color name="app_background">#121212</color>
+
+    <!-- Option Colors -->
+    <color name="option_one_bg">#3D5AFE</color>
+    <color name="option_two_bg">#F50057</color>
+    <color name="option_three_bg">#00E676</color>
+    <color name="option_four_bg">#FFEA00</color>
+    <color name="option_text_dark">#121212</color>
+    <color name="input_box_bg">#2C2C2C</color>
+    <color name="input_box_stroke">#444444</color>
+</resources>
